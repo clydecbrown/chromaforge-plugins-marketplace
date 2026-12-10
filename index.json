@@ -1,12 +1,12 @@
 {
  "format": 1,
- "generated": "2026-11-27T13:41:40Z",
+ "generated": "2026-12-10T09:41:21Z",
  "source": "https://github.com/emmertex/chromaforge-plugins",
  "plugins": [
   {
    "id": "io.github.clydecbrown.dxo-pureraw",
    "name": "ccb: Edit in DxO PureRAW",
-   "version": "0.2.1",
+   "version": "0.3.0",
    "kind": "plugin",
    "tier": "community",
    "summary": "Sends raw photos to DxO PureRAW and adds the DNGs it makes to the album you sent them from",
@@ -20,9 +20,9 @@
    "platforms": [
     "macos"
    ],
-   "url": "https://github.com/clydecbrown/chromaforge-plugins/releases/download/ccb-dxo-pureraw-v0.2.1/ccb-dxo-pureraw-0.2.1.wasm",
-   "sha256": "520a03667fee138cef7ca57d9bd34c121a8751a87b8895202a7822a3d267ec1b",
-   "size": 236118,
+   "url": "https://github.com/clydecbrown/chromaforge-plugins/releases/download/ccb-dxo-pureraw-v0.3.0/ccb-dxo-pureraw-0.3.0.wasm",
+   "sha256": "f73acc48bc31f7f8661c7e93c446f57c8590020995a582ff085c11630a53f4ff",
+   "size": 232796,
    "requires": [
     "programs",
     "libraryAdd",
@@ -40,12 +40,12 @@
    ],
    "stamped": true,
    "signer": "eed2 3b12 ecbf 5206",
-   "license": "MIT",
+   "license": "GPL-3.0-or-later",
    "homepage": "https://github.com/clydecbrown/chromaforge-plugins",
    "repository": "https://github.com/clydecbrown/chromaforge-plugins",
-   "changelog": "https://github.com/clydecbrown/chromaforge-plugins/releases/tag/ccb-dxo-pureraw-v0.2.1",
-   "released": "2026-11-25T00:47:28Z",
-   "tag": "ccb-dxo-pureraw-v0.2.1",
+   "changelog": "https://github.com/clydecbrown/chromaforge-plugins/releases/tag/ccb-dxo-pureraw-v0.3.0",
+   "released": "2026-12-10T02:37:25Z",
+   "tag": "ccb-dxo-pureraw-v0.3.0",
    "record": "ccb-dxo-pureraw"
   },
   {
